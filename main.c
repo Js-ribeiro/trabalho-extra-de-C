@@ -1,4 +1,5 @@
-
+// joao pedro ribeiro santos
+//rm : 570562
 #include <stdio.h>
 
 void dobrar(int *num)
